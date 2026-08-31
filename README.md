@@ -1,3 +1,5 @@
+
+
 # luci-app-oh3c
 为OH3C添加Luci界面及Makefile文件
 代码已编译，源码在：https://github.com/nanpuyue/OH3C
@@ -10,6 +12,8 @@
 ```
 the list of packages:
 luci-app-oh3c
+
+Note: the included `oh3c.py` uses Python 2 (`ConfigParser`).
 
 ##make menuconfig
 
